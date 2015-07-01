@@ -1,4 +1,4 @@
-###EHRSAS WIKI!
+###MIS 525:  Object Oriented Programming   Final Project
 
 _The goal of the project is to deploy the different object oriented concepts studied in class to build one integrated application that simulates a real world problem. The project will be implemented using the Java programming language._
 
