@@ -14,11 +14,11 @@ _This is a Electronic Health Record System With Appointment Scheduler that manag
 ###GUI
 *  _Java GUI capabilities will be used to display windows to for input, modify patient information and display results of queries for retrieval of information._
 
-##Objects and Classes
+###Objects and Classes
 *  _Functions performed by the medical information system_
 
 
-
+###Grading
 ![](https://github.com/RMU-Java/ElectronicHealthRecordSystem/blob/master/2015_06_24_09_10_20_Project_Grading_JavaProject.png)
 
 
