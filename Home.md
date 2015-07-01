@@ -19,7 +19,7 @@ _This is a Electronic Health Record System With Appointment Scheduler that manag
 
 
 ###Grading
-![](https://github.com/RMU-Java/ElectronicHealthRecordSystem/blob/master/2015_06_24_09_10_20_Project_Grading_JavaProject.png)
+![](http://i.imgur.com/uphy7DZ.png)
 
 
 
